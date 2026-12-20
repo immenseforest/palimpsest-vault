@@ -1,5 +1,6 @@
 """python folio.py transcript.json output.pdf [unicode-font.ttf]"""
 import json, sys, io, hashlib
+from latex_render import draw_text
 from pathlib import Path
 from PIL import Image
 from reportlab.pdfgen.canvas import Canvas
@@ -40,11 +41,10 @@ def space(n):
     if y-n<44:
         c.showPage()
         page()
-def line(s):
-    global y
-    space(18)
-    label(48,y,s,"#F5F5F5",12,font)
-    y-=18
+def validate(word):
+    for ch in word:
+        if not ch.isprintable() or (ord(ch)>126 if font=="Helvetica" else not fm.getFont(font).face.charToGlyph.get(ord(ch))):
+            raise ValueError("Use a compatible font or alternate renderer for "+repr(ch))
 page()
 count=0
 for i,m in enumerate(turns,1):
@@ -56,17 +56,7 @@ for i,m in enumerate(turns,1):
     if not m["parts"]: raise ValueError("Missing content")
     for part in m["parts"]:
         if isinstance(part,str):
-            for row in part.replace("\r\n","\n").replace("\r","\n").expandtabs(4).split("\n"):
-                s=""
-                for ch in row:
-                    if not ch.isprintable() or (ord(ch)>126 if font=="Helvetica" else not fm.getFont(font).face.charToGlyph.get(ord(ch))):
-                        raise ValueError("Use a compatible font or alternate renderer for "+repr(ch))
-                    if fm.stringWidth(s+ch,font,12)>515:
-                        k=s.rfind(" ")+1 or len(s)
-                        line(s[:k])
-                        s=s[k:]
-                    s+=ch
-                line(s)
+            y=draw_text(c,part,font,y,page,validate)
         else:
             name=part["image"]
             if Path(name).name!=name or "/" in name or chr(92) in name: raise ValueError(name)
@@ -95,3 +85,4 @@ check=PdfReader(out)
 for name,b in files.items():
     if check.attachments[name][0]!=b: raise ValueError(name)
 with dest.open("xb") as f: f.write(out.getvalue())
+

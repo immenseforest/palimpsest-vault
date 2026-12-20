@@ -1,0 +1,132 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/Names 11 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 405
+>>
+stream
+Gatmu_/FoZ'ZTV>(#O$&J8K!.4Y856`Pa>tlB3.o<b2:g^p\`B:Srf,*B^DtqqBZqqqa!f@+9H\B-m%\0qEB)!P8H#^4]d$Aj)ao,:P^7p"la\a-no[TnL=$ifO:b3pcJA3:$4T7?+VN@OraW15%6![mH$"(3mY&$"c"FW(kUe>J++mHe8k]8QS^+Q&[]@nJ4b4W8<^m5#_soaV]usqO&bXPm.XCPa:.*5XM,m,Q]:UmVV*^U5c^0pO&H@[N62n1^bObEP+@1nO"O^:j!h;#497c=QfRo8dg"glYTtqEN3=)l7]Vp(qOJ$9[ja3r.-o=!f7sH:6J%Tj&c,]<;`*Jh).C_+`G`'jf*4?X/u*O\e/a_VcAr2q5Hg:+N<V[NjNZPlqk9no`pbuqZ-qLYaY~>
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous)
+/CreationDate (D\07220000101000000\05300\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220000101000000\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Layout proof)
+/Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Type /EmbeddedFile
+/Length 244
+>>
+stream
+{"title":"Layout proof","complete":true,"turns":2,"visuals":0,"messages":[{"role":"user","parts":["Is the original wording preserved?"]},{"role":"assistant","parts":["Yes. This sample includes the original transcript as a PDF attachment."]}]}
+
+endstream
+endobj
+10 0 obj
+<<
+/Type /Filespec
+/F (transcript\056json)
+/EF <<
+/F 9 0 R
+>>
+>>
+endobj
+11 0 obj
+<<
+/EmbeddedFiles 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Names [ (transcript\056json) 10 0 R ]
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000097 00000 n 
+0000000156 00000 n 
+0000000345 00000 n 
+0000000841 00000 n 
+0000000882 00000 n 
+0000000989 00000 n 
+0000001101 00000 n 
+0000001394 00000 n 
+0000001709 00000 n 
+0000001790 00000 n 
+0000001834 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <17ff8b85630864426c68e856119c6022> <17ff8b85630864426c68e856119c6022> ]
+>>
+startxref
+1895
+%%EOF
